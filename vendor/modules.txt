@@ -7,11 +7,15 @@ github.com/bitfield/gotestdox
 # github.com/cespare/xxhash/v2 v2.3.0
 ## explicit; go 1.11
 github.com/cespare/xxhash/v2
-# github.com/containerd/containerd/v2 v2.4.2
-## explicit; go 1.26.6
+# github.com/containerd/callscreen v0.1.0
+## explicit; go 1.25.0
+github.com/containerd/callscreen
+# github.com/containerd/containerd/v2 v2.4.4
+## explicit; go 1.26.3
 github.com/containerd/containerd/v2/core/content
 github.com/containerd/containerd/v2/core/images
 github.com/containerd/containerd/v2/core/images/archive
+github.com/containerd/containerd/v2/core/internal/traversal
 github.com/containerd/containerd/v2/core/remotes
 github.com/containerd/containerd/v2/core/remotes/docker
 github.com/containerd/containerd/v2/core/remotes/docker/auth
@@ -20,6 +24,7 @@ github.com/containerd/containerd/v2/core/transfer
 github.com/containerd/containerd/v2/defaults
 github.com/containerd/containerd/v2/internal/fsverity
 github.com/containerd/containerd/v2/internal/lazyregexp
+github.com/containerd/containerd/v2/internal/netpolicy
 github.com/containerd/containerd/v2/internal/randutil
 github.com/containerd/containerd/v2/pkg/archive/compression
 github.com/containerd/containerd/v2/pkg/filters
@@ -115,7 +120,7 @@ github.com/in-toto/in-toto-golang/in_toto/slsa_provenance/v1
 # github.com/joho/godotenv v1.5.1
 ## explicit; go 1.12
 github.com/joho/godotenv
-# github.com/klauspost/compress v1.20.2
+# github.com/klauspost/compress v1.20.3
 ## explicit; go 1.25
 github.com/klauspost/compress
 github.com/klauspost/compress/flate
